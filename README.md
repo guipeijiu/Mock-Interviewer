@@ -296,6 +296,8 @@ Copy-Item .env.example .env
 python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ```
 
+Windows 也可以直接双击项目根目录的 `start_interviewer.bat`，脚本会使用 `pytorch` conda 环境启动服务并自动打开浏览器。
+
 打开页面：
 
 ```text
