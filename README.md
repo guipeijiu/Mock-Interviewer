@@ -290,6 +290,15 @@ python -m pip install -r requirements.txt
 Copy-Item .env.example .env
 ```
 
+默认只需要在 `.env` 里填写两个私密字段：
+
+```env
+DEEPSEEK_API_KEY=你的 DeepSeek Key
+MINIMAX_API_KEY=你的 MiniMax Key
+```
+
+首次运行语音识别和图片 OCR 时，`faster-whisper` / `paddleocr` 可能会自动下载模型文件，下载位置由 `.env` 中的 `SPEECH_MODEL_DIR=storage/models/whisper` 等配置控制。
+
 启动服务：
 
 ```powershell
